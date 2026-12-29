@@ -21,7 +21,7 @@ clean core: extensions that keep the standard intact and stay upgrade-safe.
 
 ## Selected work
 
-- **[telco-churn-predictor](https://github.com/serhatmercan/telco-churn-predictor)**: Applied ML project with a scikit-learn pipeline, SHAP explanations and a FastAPI web app
+- **[Do rules help AI assistants write better ABAP?](https://community.sap.com/t5/technology-blog-posts-by-members/do-rules-help-ai-assistants-write-better-abap-i-measured-it/ba-p/14541886)**: A measured experiment with ABAPGuide, published on SAP Community
 - **Finance Intelligence Copilot** (internal R&D): Generative AI support for SAP Finance decisions, with evidence-based explanations and human approval
 - **AI-Assisted SAP ABAP Cloud Modernization** (internal): Moving legacy SAP solutions toward ABAP Cloud, RAP and CDS with AI-assisted engineering
 
