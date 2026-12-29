@@ -25,14 +25,11 @@ clean core: extensions that keep the standard intact and stay upgrade-safe.
 - **Finance Intelligence Copilot** (internal R&D): Generative AI support for SAP Finance decisions, with evidence-based explanations and human approval
 - **AI-Assisted SAP ABAP Cloud Modernization** (internal): Moving legacy SAP solutions toward ABAP Cloud, RAP and CDS with AI-assisted engineering
 
-## In progress
+## Planned
 
-- **ABAP-Cookbook**: Reusable end-to-end ABAP components
 - **RAPGuide**: ABAP RESTful Application Programming Model
+- **AIGuide**: Business AI, Generative AI Hub, AI Core and Joule
 - **CAPGuide**: SAP Cloud Application Programming Model
-- **HANAGuide**: SQLScript, AMDP and code pushdown
-- **SAP-AI-Guide**: Business AI, Generative AI Hub, AI Core and Joule
-- **SAP-Architecture-Guide**: Architecture decisions, clean core, integration and BTP
 
 ## Contact
 
